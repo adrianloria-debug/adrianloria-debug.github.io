@@ -1,0 +1,12 @@
+.ImagenGrande {
+    background-color: #444;
+    color: white;
+    padding: 100px 0;
+    text-align: left;
+}
+
+.ImagenGrande h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
